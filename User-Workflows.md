@@ -29,7 +29,8 @@ Lancer gets accepted
 
 
 Challenges;
-*Showing pricing for Fil since its not automatic like etc in Metamask 
+*Showing pricing for Fil in USD
+since its not automatic like etc in Metamask 
 
 Next Plans:
 ADD Analytic platform
